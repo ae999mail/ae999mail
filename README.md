@@ -245,7 +245,7 @@ Python осваиваю сознательно, шаг за шагом. А ИИ 
 
 [![GitHub](https://img.shields.io/badge/GitHub-@ae999mail-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ae999mail)
 [![Gmail](https://img.shields.io/badge/Email-ae999@mail.ru-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ae999@mail.ru)
-[![Мой сайт](https://img.shields.io/badge/Сайт-ae999.narod.ru-F09A30?style=for-the-badge&logo=globe&logoColor=white)](https://ae999.narod.ru)
+[![Мой сайт](https://img.shields.io/badge/Сайт-minipog.ru-F09A30?style=for-the-badge&logo=globe&logoColor=white)](https://minipog.ru)
 
 </div>
 
