@@ -209,7 +209,7 @@ Python осваиваю сознательно, шаг за шагом. А ИИ 
 
 Могу собрать сайт не только для себя — например, для небольшого бизнеса или частного мастера:
 
-- 🎨 **сайт художника** — галерея работ, биография, контакты, возможность заказа ![LumieraNN](https://github.com/ae999mail/LumieraNN);
+- 🎨 **![сайт художника](https://github.com/ae999mail/LumieraNN)** — галерея работ, биография, контакты, возможность заказа;
 - 💇 **сайт салона красоты** — услуги и прайс, мастера, контакты и запись;
 - 🔧 **сайт СТО (станции обслуживания автомобилей)** — перечень работ, прайс-лист, запись на сервис.
 
@@ -222,9 +222,9 @@ Python осваиваю сознательно, шаг за шагом. А ИИ 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ae999mail&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="Статистика GitHub" height="165" />
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=ae999mail&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" alt="Статистика GitHub" height="165" /> -->
 <img src="https://streak-stats.demolab.com/?user=ae999mail&hide_border=true&theme=github_dark" alt="Серия коммитов" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ae999mail&layout=compact&hide_border=true&langs_count=8&theme=github_dark" alt="Языки по проектам" height="165" />
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ae999mail&layout=compact&hide_border=true&langs_count=8&theme=github_dark" alt="Языки по проектам" height="165" /> -->
 
 </div>
 
