@@ -1,19 +1,5 @@
 ## Hi there 👋
 
-<!--
-**ae999mail/ae999mail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 
 <!-- ─────────────────────────────────────────────────────────────
      README ПРОФИЛЯ GITHUB
@@ -27,7 +13,7 @@ Here are some ideas to get you started:
 
 <a name="top"></a>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&height=120&lines=Инженер+и+вайбкодер;От+сайта+на+HTML+до+CRM-системы;Код+из+диалога+—+в+продакшен" alt="Инженер и вайбкодер · От сайта до CRM · Код из диалога в продакшен" />
+Инженер и вайбкодер · От сайта до CRM · Код из диалога в продакшен
 
 # 👋 Привет! Я **Aleksey**
 
@@ -38,9 +24,9 @@ Here are some ideas to get you started:
 
 <br>
 
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/ae999mail)
-![Сайт](https://img.shields.io/badge/-Мой_сайт-orange?style=flat-square&logo=internetexplorer&logoColor=white&link=https://ae999.narod.ru)
-![Email](https://img.shields.io/badge/-Написать_мне-blue?style=flat-square&logo=gmail&logoColor=white&link=mailto:ae999@mail.ru)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white&link=https://github.com/ae999mail)](https://github.com/ae999mail)
+[![Email](https://img.shields.io/badge/-Написать_мне-blue?style=flat-square&logo=gmail&logoColor=white&link=mailto:ae999@mail.ru)](mailto:ae999@mail.ru)
+[![Мой сайт](https://img.shields.io/badge/-Мой_сайт-orange?style=flat-square&logo=internetexplorer&logoColor=white&link=https://ae999.narod.ru)](https://minipog.ru)
 ![Профиль просмотрен](https://komarev.com/ghpvc/?username=ae999mail&style=flat-square&color=blue)
 
 </div>
